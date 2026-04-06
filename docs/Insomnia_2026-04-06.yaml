@@ -1,0 +1,296 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: S1_R3_R4
+meta:
+  id: wrk_9697cb9dd36647e3ac5aa274dcc83bdc
+  created: 1774888227280
+  modified: 1774888242043
+  description: ""
+collection:
+  - name: categoria
+    meta:
+      id: fld_da89bc49ab61446989c68c56cc6d9878
+      created: 1775475099414
+      modified: 1775475099414
+      sortKey: -1775475099414
+      description: ""
+    children:
+      - url: http://localhost:8080/categorias
+        name: select
+        meta:
+          id: req_b509d35fc5324a1c924a620ae1a16529
+          created: 1774888248830
+          modified: 1775478315931
+          isPrivate: false
+          description: ""
+          sortKey: -1775475111056
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/categorias/3
+        name: delete
+        meta:
+          id: req_48e15b75116b440cbf6c05f1c5b6db91
+          created: 1774892033076
+          modified: 1775475462739
+          isPrivate: false
+          description: ""
+          sortKey: -1775475110956
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/categorias
+        name: atualizar
+        meta:
+          id: req_39fcec4cdcc5444486bd19a4fbe03cb6
+          created: 1774892048724
+          modified: 1775475489461
+          isPrivate: false
+          description: ""
+          sortKey: -1775475110756
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome":"eletronicos 3",
+            	"descricao":"produtos"
+            }
+        parameters:
+          - name: id
+            value: "0"
+            description: ""
+            disabled: false
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/categorias
+        name: insert
+        meta:
+          id: req_8041c76a922c4102a52fab2081f4f623
+          created: 1774892050420
+          modified: 1775475476134
+          isPrivate: false
+          description: ""
+          sortKey: -1775475110856
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome":"eletronicos",
+            	"descricao":"produtos"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: produto
+    meta:
+      id: fld_7d58adb611844692ba76de280a229344
+      created: 1775475131534
+      modified: 1775475131534
+      sortKey: -1775475131534
+      description: ""
+    children:
+      - url: localhost:8080/produtos/1
+        name: delete
+        meta:
+          id: req_6351b84d12f04b94ab673ff2c1aad95a
+          created: 1775475136682
+          modified: 1775480980794
+          isPrivate: false
+          description: ""
+          sortKey: -1775475136682
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos
+        name: atualizar
+        meta:
+          id: req_2966e752b1604ed98d82e2d024f74c8c
+          created: 1775475144067
+          modified: 1775480657284
+          isPrivate: false
+          description: ""
+          sortKey: -1775475144067
+        method: PUT
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+            - name: nome
+              value: celular
+              description: ""
+              disabled: false
+            - name: valor
+              value: "5000"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\49048936896\Downloads\3Semestre\PPDM1\modeloAt01_S1_R2\assets\shopping.jpg
+              type: file
+        parameters:
+          - name: id
+            value: "1"
+            description: ""
+            disabled: false
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos
+        name: insert
+        meta:
+          id: req_539f6dff626f4b35b33dede9e73128d2
+          created: 1775475150581
+          modified: 1775480069498
+          isPrivate: false
+          description: ""
+          sortKey: -1775475150581
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "2"
+              description: ""
+              disabled: false
+            - name: nome
+              value: computador
+              description: ""
+              disabled: false
+            - name: valor
+              value: "7000"
+              description: ""
+              disabled: false
+            - name: image
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\49048936896\Downloads\3Semestre\PPDM1\modeloAt01_S1_R2\assets\computador.jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos
+        name: select
+        meta:
+          id: req_0474517551ee4490b95fd179c55d9081
+          created: 1775475152869
+          modified: 1775475512448
+          isPrivate: false
+          description: ""
+          sortKey: -1775475152869
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.4.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_a5b87446c9164b2f04dcacb853d574e61de2711b
+    created: 1774888227295
+    modified: 1774888227295
+environments:
+  name: Base Environment
+  meta:
+    id: env_a5b87446c9164b2f04dcacb853d574e61de2711b
+    created: 1774888227287
+    modified: 1774888227287
+    isPrivate: false
